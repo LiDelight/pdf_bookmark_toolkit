@@ -56,12 +56,12 @@ python3 add_pdf_bookmarks.py \
   "细胞生物学_第5版_with_bookmarks.pdf"
 ```
 
-## 当前打包内容
+## 当前仓库内容
 
 - `add_pdf_bookmarks.py`：主脚本
 - `toc.csv`：当前目录文件
-- `README_add_pdf_bookmarks.md`：说明文档
+- `README.md`：说明文档
 
 说明：
-- 大 PDF 没有放进压缩包
+- 仓库没有包含原始大 PDF
 - 如果后续更换 PDF，只需要保留脚本并替换 `toc.csv`
