@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Keep the repository lightweight; this PDF should be distributed separately
+细胞生物学_第5版_with_bookmarks.pdf
